@@ -16,3 +16,4 @@
 * agenda 
 * fivdi/onoff
 * socket.io
+* firebase-sdk
